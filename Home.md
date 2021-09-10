@@ -8,6 +8,7 @@ This page is mostly intended for listing games/apps which LibSpeedhack works wit
 * Twilight Escape
 * Sunless Skies (Steam)
   * _Note:_ Works when ran through Steam with `[...]/speedhack %command%` (change the path) in game properties. Running from terminal directly does not work. Game version 2.00.957eac2d.
+* oO (Steam) (tested with 0.5 times slowdown)
 
 # Kinda works with:
 
