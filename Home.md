@@ -1,12 +1,14 @@
 Welcome to the libspeedhack wiki!
 
-This page is mostly intended for listing games/apps which LibSpeedhack works with, everything else is in README.md
+This page is mostly intended for listing games/apps which LibSpeedhack works with. Everything else is in README.md
 
 # Notes:
 * Libspeedhack does **not** work with any "Pressure Vessel"-packaged Steam runtime, e.g. "Soldier" that is force-used by **Proton**.
-  * Use this pressure-vent.sh to cut the runtime out: https://gist.github.com/evg-zhabotinsky/cd54c8d8bf3803599d3b33cc56e6fbc0
-  * Example: `~/path/to/pressure-vent.sh ~/path/to/speedhack %command%`
-  * You will have to install all dependencies yuorself, because the runtime won't be available when launching like that.
+  * One way of dealing with this is disabling Steam runtime 
+    * Use this pressure-vent.sh to cut the runtime out: https://gist.github.com/evg-zhabotinsky/cd54c8d8bf3803599d3b33cc56e6fbc0
+    * Example: `~/path/to/pressure-vent.sh ~/path/to/speedhack %command%`
+    * You will have to install all dependencies yourself because the runtime won't be available when launching like that.
+  * Another way of dealing with this is if you are on Arch Linux installing proton/proton-experimental/proton-ge-custom aur packages they are built to not expect Steam runtime
 * Please mark games that use Wine/Proton as such, they might behave differently from native versions.
 * When you try to run a game directly, "bypassing" Steam, speedhack might not work
   * What likely happens is that game terminates and relaunches itself through Steam
@@ -22,7 +24,7 @@ This page is mostly intended for listing games/apps which LibSpeedhack works wit
 * Factorio
 * Noita (uses Proton so requires `pressure-vent.sh`, see [Notes](#notes) above)
 
-# Kinda works with:
+# Kind of works with:
 
 * Half-Life: Source (save often, as it might hang unexpectedly if you abuse slowdown too much)
 
