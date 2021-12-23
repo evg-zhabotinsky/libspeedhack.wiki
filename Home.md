@@ -13,9 +13,10 @@ This page is mostly intended for listing games/apps which LibSpeedhack works wit
 
 # Kinda works with:
 
-* Half-Life:Source (save often, as it might hang unexpectedly if you abuse slowdown too much)
+* Half-Life: Source (save often, as it might hang unexpectedly if you abuse slowdown too much)
 
 # Doesn't work with:
 
 * Witch's house (animation slows down and game starts to lag, but action doesn't slow at all)
 * VirtualBox
+* Loop Odyssey (Steam, Proton)
