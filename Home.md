@@ -2,6 +2,16 @@ Welcome to the libspeedhack wiki!
 
 This page is mostly intended for listing games/apps which LibSpeedhack works with, everything else is in README.md
 
+# Notes:
+* Libspeedhack does **not** work with any "Pressure Vessel"-packaged Steam runtime, e.g. "Soldier" that is force-used by **Proton**.
+  * Use this pressure-vent.sh to cut the runtime out: https://gist.github.com/evg-zhabotinsky/cd54c8d8bf3803599d3b33cc56e6fbc0
+  * Example: `~/path/to/pressure-vent.sh ~/path/to/speedhack %command%`
+  * You will have to install all dependencies yuorself, because the runtime won't be available when launching like that.
+* Please mark games that use Wine/Proton as such, they might behave differently from native versions.
+* When you try to run a game directly, "bypassing" Steam, speedhack might not work
+  * What likely happens is that game terminates and relaunches itself through Steam
+  * Use Steam's "Launch options" for that game instead
+
 # Works well with:
 
 * Undertale
@@ -10,6 +20,7 @@ This page is mostly intended for listing games/apps which LibSpeedhack works wit
   * _Note:_ Works when ran through Steam with `[...]/speedhack %command%` (change the path) in game properties. Running from terminal directly does not work. Game version 2.00.957eac2d.
 * oO (Steam) (tested with 0.5 times slowdown)
 * Factorio
+* Noita (uses Proton so requires `pressure-vent.sh`, see [Notes](#notes) above)
 
 # Kinda works with:
 
