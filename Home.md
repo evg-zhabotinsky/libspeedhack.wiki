@@ -24,6 +24,7 @@ This page is mostly intended for listing games/apps which LibSpeedhack works wit
 * oO (Steam) (tested with 0.5 times slowdown)
 * Factorio
 * Noita (uses Proton so requires `pressure-vent.sh`, see [Notes](#notes) above)
+* Cruelty Squad (Native)
 
 # Kind of works with:
 
