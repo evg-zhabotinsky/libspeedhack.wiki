@@ -25,6 +25,8 @@ This page is mostly intended for listing games/apps which LibSpeedhack works wit
 * Factorio
 * Noita (uses Proton so requires `pressure-vent.sh`, see [Notes](#notes) above)
 * Cruelty Squad (Native)
+* FTL: Faster than Light (Steam)
+  * _Note:_ Extreme speedup may break audio, and "quit" option from the main menu will hang, but it's good enough.
 
 # Kind of works with:
 
