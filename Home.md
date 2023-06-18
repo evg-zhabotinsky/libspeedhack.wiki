@@ -27,6 +27,7 @@ This page is mostly intended for listing games/apps which LibSpeedhack works wit
 * Cruelty Squad (Native)
 * FTL: Faster than Light (Steam)
   * _Note:_ Extreme speedup may break audio, and "quit" option from the main menu will hang, but it's good enough.
+  * _Note:_ To unlock higher speeds, go to settings menu and toggle VSync and Frame Limit options on and off again.
 
 # Kind of works with:
 
